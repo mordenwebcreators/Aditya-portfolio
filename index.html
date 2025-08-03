@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">PORTFOLIO</div>
+            <nav class="nav">
+                <a href="#" class="active">HOME</a>
+                <a href="#">ABOUT ME</a>
+                <a href="#">SERVICES</a>
+                <a href="#">PROJECTS</a>
+                <a href="#">CONTACTS</a>
+
+            </nav>
+            <!-- <div class="social-menu">
+                <div class="social-icons">
+                    <a href="#" class="social-icon">🌐</a>
+                    <a href="#" class="social-icon">📷</a>
+                    <a href="#" class="social-icon">Be</a>
+                    <a href="#" class="social-icon">in</a>
+                </div>
+                <div class="menu-toggle" onclick="toggleMenu()">
+                    <div class="menu-line"></div>
+                    <div class="menu-line"></div>
+                    <div class="menu-line"></div>
+                </div>
+            </div> -->
+        </header>
+
+        <main class="main-section">
+            <div class="text-content">
+                <div class="subtitle">DESIGNER EST.2000</div>
+                <h1 class="main-title">Hi. I'm Aditya<br></h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quam excepturi sint totam doloremque
+                    veritatis ducimus exercitationem delectus obcaecati iste, odit quibusdam similique veniam. Soluta.
+                </p>
+                <div class="scroll-down" onclick="scrollToAbout()">
+                    <span class="scroll-arrow">›</span>
+                </div>
+            </div>
+            <div class="image-section">
+                <div class="profile-container">
+                    <img src="https://i.pinimg.com/736x/83/5b/57/835b5753df1ad4151a58456228cebd15.jpg" alt="Profile"
+                        class="profile-image">
+                </div>
+            </div>
+        </main>
+
+        <!-- <section class="about-section" id="about">
+            <div class="about-header">
+                <h2 class="about-title">ABOUT</h2>
+                <div class="about-arrow" onclick="expandAbout()">→</div>
+            </div>
+            <p class="about-description">
+                GAINED MATTHEW IS A TALENTED FREELANCE DESIGNER & DEVELOPER, FOCUSED ON UX CREATING POWERFUL AND
+                TECHNICAL EXPERTISE....
+            </p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">5M+</div>
+                    <div class="stat-label">SUCCESS PROJECT</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3K+</div>
+                    <div class="stat-label">PROJECT LAUNCHED</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24+</div>
+                    <div class="stat-label">YEARS EXPERIENCE</div>
+                </div>
+            </div>
+        </section> -->
+
+        <section class="skills-container">
+            <div class="skills-inner">
+                <h1 class="skills-main-title">Why do you Choose me</h1>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="uiux">UI/UX</button>
+                    <button class="filter-btn" data-filter="other">Other Skills</button>
+                </div>
+
+                <div class="skills-content">
+                    <div class="tools-section">
+                        <h2 class="section-title">Tools</h2>
+                        <div class="tools-list">
+                            <div class="tool-item">
+                                <div class="tool-icon vscode-icon"></div><span class="tool-name">Visual Studio
+                                    Code</span>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-icon git-icon"></div><span class="tool-name">Git</span>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-icon github-icon"></div><span class="tool-name">GitHub</span>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-icon figma-icon"></div><span class="tool-name">Figma</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-section">
+                        <h2 class="section-title">Skills</h2>
+                        <div class="skills-list" id="frontend-skills">
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">HTML</span>
+                                    <div class="skill-right">
+                                        <div class="skill-icon html-icon"></div><span
+                                            class="skill-percentage">95%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="95"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">React</span>
+                                    <div class="skill-right">
+                                        <div class="skill-icon react-icon"></div><span
+                                            class="skill-percentage">90%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">CSS</span>
+                                    <div class="skill-right">
+                                        <div class="skill-icon css-icon"></div><span class="skill-percentage">87%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="87"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">JavaScript</span>
+                                    <div class="skill-right">
+                                        <div class="skill-icon js-icon"></div><span class="skill-percentage">82%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="82"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Tailwind CSS</span>
+                                    <div class="skill-right">
+                                        <div class="skill-icon tailwind-icon"></div><span
+                                            class="skill-percentage">80%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80"></div>
+                                </div>
+                            </div>
+        </section>
+
+
+        <div class="carousel-container">
+            <section class="recruiter-heading">
+                <p class="subheading">RECRUITER STORIES</p>
+                <h2>HERE'S WHAT OUR RECRUITERS<br>HAVE TO SAY</h2>
+            </section>
+            <button class="carousel-btn btn-left" aria-label="Previous testimonials">←</button>
+            <div class="carousel-track" id="carousel">
+                <div class="video-card">
+                    <div class="video-thumbnail"><img
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=600&fit=crop&crop=face"
+                            alt="Ayush Pandey" />
+                        <div class="play-button"></div>
+                    </div><video class="video-player" loop>
+                        <source
+                            src="https://assets.mixkit.co/videos/preview/mixkit-man-dancing-under-changing-lights-1240-large.mp4"
+                            type="video/mp4">
+                    </video>
+                    <div class="progress-container">
+                        <div class="progress-bar"></div>
+                    </div>
+                    <div class="video-controls"><button class="play-pause-btn">⏯</button><button
+                            class="mute-btn">🔊</button><button class="fullscreen-btn">⛶</button></div>
+                    <div class="close-video"></div>
+                    <div class="video-info">
+                        <h3>Ayush Pandey</h3>
+                        <p>Video editor at Ali Abdaal</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail"><img
+                            src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=600&fit=crop&crop=face"
+                            alt="Shafin Khan" />
+                        <div class="play-button"></div>
+                    </div><video class="video-player" loop>
+                        <source
+                            src="https://assets.mixkit.co/videos/preview/mixkit-tree-with-yellow-flowers-1173-large.mp4"
+                            type="video/mp4">
+                    </video>
+                    <div class="progress-container">
+                        <div class="progress-bar"></div>
+                    </div>
+                    <div class="video-controls"><button class="play-pause-btn">⏯</button><button
+                            class="mute-btn">🔊</button><button class="fullscreen-btn">⛶</button></div>
+                    <div class="close-video"></div>
+                    <div class="video-info">
+                        <h3>Shafin Khan</h3>
+                        <p>Video editor at 10K Designers</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail"><img
+                            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=600&fit=crop&crop=face"
+                            alt="Yuvraj Garg" />
+                        <div class="play-button"></div>
+                    </div><video class="video-player" loop>
+                        <source
+                            src="https://assets.mixkit.co/videos/preview/mixkit-going-down-a-curved-highway-down-a-mountain-41576-large.mp4"
+                            type="video/mp4">
+                    </video>
+                    <div class="progress-container">
+                        <div class="progress-bar"></div>
+                    </div>
+                    <div class="video-controls"><button class="play-pause-btn">⏯</button><button
+                            class="mute-btn">🔊</button><button class="fullscreen-btn">⛶</button></div>
+                    <div class="close-video"></div>
+                    <div class="video-info">
+                        <h3>Yuvraj Garg</h3>
+                        <p>Video Editor at Revolio</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail"><img
+                            src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=600&fit=crop&crop=face"
+                            alt="Zanish Gajra" />
+                        <div class="play-button"></div>
+                        <div class="platform-tag">coaster</div>
+                    </div><video class="video-player" loop>
+                        <source
+                            src="https://assets.mixkit.co/videos/preview/mixkit-father-and-his-little-daughter-eating-marshmallows-in-nature-39765-large.mp4"
+                            type="video/mp4">
+                    </video>
+                    <div class="progress-container">
+                        <div class="progress-bar"></div>
+                    </div>
+                    <div class="video-controls"><button class="play-pause-btn">⏯</button><button
+                            class="mute-btn">🔊</button><button class="fullscreen-btn">⛶</button></div>
+                    <div class="close-video"></div>
+                    <div class="video-info">
+                        <h3>Zanish Gajra</h3>
+                        <p>Video Editor at Bilawal</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail"><img
+                            src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=600&fit=crop&crop=face"
+                            alt="Asif Rahman" />
+                        <div class="play-button"></div>
+                    </div><video class="video-player" loop>
+                        <source
+                            src="https://assets.mixkit.co/videos/preview/mixkit-woman-sitting-on-a-bench-looking-at-the-sea-3973-large.mp4"
+                            type="video/mp4">
+                    </video>
+                    <div class="progress-container">
+                        <div class="progress-bar"></div>
+                    </div>
+                    <div class="video-controls"><button class="play-pause-btn">⏯</button><button
+                            class="mute-btn">🔊</button><button class="fullscreen-btn">⛶</button></div>
+                    <div class="close-video"></div>
+                    <div class="video-info">
+                        <h3>Asif Rahman</h3>
+                        <p>Video Editor at Creative Studio</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail"><img
+                            src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=400&h=600&fit=crop&crop=face"
+                            alt="Ravi Sharma" />
+                        <div class="play-button"></div>
+                    </div><video class="video-player" loop>
+                        <source
+                            src="https://assets.mixkit.co/videos/preview/mixkit-woman-walking-on-a-road-in-the-forest-3986-large.mp4"
+                            type="video/mp4">
+                    </video>
+                    <div class="progress-container">
+                        <div class="progress-bar"></div>
+                    </div>
+                    <div class="video-controls"><button class="play-pause-btn">⏯</button><button
+                            class="mute-btn">🔊</button><button class="fullscreen-btn">⛶</button></div>
+                    <div class="close-video"></div>
+                    <div class="video-info">
+                        <h3>Ravi Sharma</h3>
+                        <p>Video Editor at Tech Media</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn btn-right" aria-label="Next testimonials">→</button>
+        </div>
+        <section class="timeline-section-container">
+            <div class="timeline-header">
+                <h1>INTERACTIVE SHOWCASE</h1>
+            </div>
+            <div class="timeline-wrapper">
+                <div class="timeline-line">
+                    <div class="timeline-line-progress"></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="year-badge">2021</div>
+                        <div class="content-box">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/LDU_Txk06tM"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe></div>
+                            <p>Project kickoff meeting highlights and initial brainstorming session with the team.</p>
+                        </div>
+                        <div class="phase-badge">Project Initiation</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="year-badge">2022</div>
+                        <div class="content-box">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/3QptN81Ab2I"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe></div>
+                            <p>Strategic planning phase with key stakeholders and roadmap presentation.</p>
+                        </div>
+                        <div class="phase-badge">Planning & Strategy</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="year-badge">2023</div>
+                        <div class="content-box">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/mL-q_PA-l74"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe></div>
+                            <p>Core development progress showing prototype testing and feature implementation.</p>
+                        </div>
+                        <div class="phase-badge">Development</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="year-badge">2024</div>
+                        <div class="content-box">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/ZxKM_g8R20A"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe></div>
+                            <p>Quality assurance testing with focus groups and beta user feedback sessions.</p>
+                        </div>
+                        <div class="phase-badge">Testing & Review</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="year-badge">2025</div>
+                        <div class="content-box">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/TIOc_2-aNqI"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe></div>
+                            <p>Performance metrics analysis and final adjustments before full deployment.</p>
+                        </div>
+                        <div class="phase-badge">Evaluation</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="year-badge">2026</div>
+                        <div class="content-box">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/5O5e0nnPrmI"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe></div>
+                            <p>Official product launch event and customer onboarding demonstrations.</p>
+                        </div>
+                        <div class="phase-badge">Implementation</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">This the project of my career<br>that's the skill..</h1>
+                <p class="hero-subtitle">I'am very creative and passion about video editing so, that's the reason
+                    behind...</p>
+                <div class="gallery-container">
+                    <div class="gallery-track">
+                        <div class="video-card"><video class="video-element" muted loop autoplay>
+                                <source
+                                    src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+                                    type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                        </div>
+                        <div class="video-card"><video class="video-element" muted loop autoplay>
+                                <source
+                                    src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+                                    type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                        </div>
+                        <div class="video-card"><video class="video-element" muted loop autoplay>
+                                <source
+                                    src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+                                    type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                        </div>
+                        <div class="video-card"><video class="video-element" muted loop autoplay>
+                                <source
+                                    src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+                                    type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                        </div>
+                        <div class="video-card"><video class="video-element" muted loop autoplay>
+                                <source
+                                    src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+                                    type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                        </div>
+                        <div class="video-card"><video class="video-element" muted loop autoplay>
+                                <source
+                                    src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+                                    type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                        </div>
+                        <div class="video-card"><video class="video-element" muted loop autoplay>
+                                <source
+                                    src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+                                    type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                        </div>
+                        <div class="video-card"><video class="video-element" muted loop autoplay>
+                                <source
+                                    src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+                                    type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                        </div>
+                        <div class="video-card"><video class="video-element" muted loop autoplay>
+                                <source
+                                    src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+                                    type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                        </div>
+                        <div class="video-card"><video class="video-element" muted loop autoplay>
+                                <source
+                                    src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+                                    type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+                <button class="generate-btn">My Project videos →</button>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3 class="feature-title">Lightning-Fast<br>Video Generation</h3>
+                        <p class="feature-description">Type what you imagine, hit enter, and watch AI bring it to life
+                            in seconds.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-title">Multiple Styles &<br>Customization</h3>
+                        <p class="feature-description">Pick a style and fine-tune details like color, lighting, and
+                            mood.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-title">High-Resolution<br>Downloads</h3>
+                        <p class="feature-description">Export your creations in high-quality resolution for print, web,
+                            or social media.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="team-section">
+        <div class="team-container">
+            <h1>Our Team</h1>
+            <p class="description">
+                A presentation is a structured communication process where information,
+                ideas, or concepts are conveyed to an audience.
+            </p>
+
+            <div class="team-slider-container">
+                <div class="team-slider" id="teamSlider">
+                    <div class="team-member active">
+                        <div class="member-image"
+                            onclick="window.open('https://instagram.com/jamiechastain', '_blank')">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face"
+                                alt="Jamie Chastain">
+                        </div>
+                        <div class="member-name">Jamie Chastain</div>
+                        <div class="social-links">
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-image" onclick="window.open('https://instagram.com/alfredotorez', '_blank')">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face"
+                                alt="Alfredo Torez">
+                        </div>
+                        <div class="member-name">Alfredo Torez</div>
+                        <div class="social-links">
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-image" onclick="window.open('https://instagram.com/aaronloeb', '_blank')">
+                            <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=300&h=300&fit=crop&crop=face"
+                                alt="Aaron Loeb">
+                        </div>
+                        <div class="member-name">Aaron Loeb</div>
+                        <div class="social-links">
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-image"
+                            onclick="window.open('https://instagram.com/morganmaxwell', '_blank')">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&h=300&fit=crop&crop=face"
+                                alt="Morgan Maxwell">
+                        </div>
+                        <div class="member-name">Morgan Maxwell</div>
+                        <div class="social-links">
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-image" onclick="window.open('https://instagram.com/davidchen', '_blank')">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&h=300&fit=crop&crop=face"
+                                alt="David Chen">
+                        </div>
+                        <div class="member-name">David Chen</div>
+                        <div class="social-links">
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-image" onclick="window.open('https://instagram.com/sarahwilson', '_blank')">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&fit=crop&crop=face"
+                                alt="Sarah Wilson">
+                        </div>
+                        <div class="member-name">Sarah Wilson</div>
+                        <div class="social-links">
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <div class="slider-btn prev"></div>
+                <div class="slider-indicators" id="indicators"></div>
+                <div class="slider-btn next"></div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- <div class="auto-play-toggle" onclick="toggleAutoPlay()" id="autoPlayBtn">
+        Auto Play: ON
+    </div> -->
+
+    <div class="bg-elements">
+        <div class="bg-circle"></div>
+        <div class="bg-circle"></div>
+        <div class="bg-circle"></div>
+    </div>
+
+    <div class="scroll-indicator">
+        <div class="scroll-progress"></div>
+    </div>
+
+
+    </div>
+
+    <!-- Header
+    <header class="header">
+        <div class="logo">Portfolio</div>
+        <nav class="nav">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Works</a>
+            <a href="#" class="active">Contact</a>
+        </nav>
+        <button class="cta-button">Let's talk</button>
+    </header> -->
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <section class="contact-section">
+                <h3>Contact Info</h3>
+
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                    </svg>
+                    <div class="contact-details">
+                        <div class="label">Mail Us</div>
+                        <p>info@bluebase.com</p>
+                        <p>info@bluebase2.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                    </svg>
+                    <div class="contact-details">
+                        <div class="label">Contact Us</div>
+                        <p>+1 504-899-8221</p>
+                        <p>+1 504-749-5458</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                    </svg>
+                    <div class="contact-details">
+                        <div class="label">Location</div>
+                        <p>22 Baker Street, Texas</p>
+                        <p>United States</p>
+                        <p>W1U 3BW</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-section">
+                <h3>Social Info</h3>
+                <div class="social-icons">
+                    <div class="social-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z" />
+                        </svg>
+                    </div>
+                    <div class="social-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z" />
+                        </svg>
+                    </div>
+                    <div class="social-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </div>
+                </div>
+            </section>
+        </aside>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section">
+            <div class="form-header">
+                <h1>Let's work <span class="highlight">together.</span></h1>
+                <div class="decorative-element">
+                    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1">
+                        <circle cx="50" cy="50" r="40" />
+                        <path d="M50 10 L50 90 M10 50 L90 50" />
+                        <circle cx="50" cy="50" r="20" />
+                    </svg>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Your Subject *</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#" class="footer-link">www.adityapandey.com</a>
+
+        <div class="footer-logo">Portfolio</div>
+
+        <nav class="footer-nav">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="copyright">
+            © All rights reserved by <a href="#">MordenWebCreators</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
